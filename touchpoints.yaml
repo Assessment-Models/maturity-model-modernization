@@ -1,10 +1,14 @@
 # =============================================================================
-# touchpoints.yaml — CR-AM-13 Phase 2 DRAFT v0.1.1 (mirror record)
+# touchpoints.yaml — CR-AM-13 v0.1.2-draft (mirror record; Operations v3 criterion remap)
 # Contract: maturity-touchpoint-contract v0.1.0-draft (technehub-labs/dea-metamodel)
 # =============================================================================
+#
+# Operations v3 remap (CR-OM-01): `theirs:` criterion ids updated to the
+# Operations v3 register (nine dimensions, D01..D09). Mapping table:
+# Assessment-Models/maturity-model-operations, migrations/v2-to-v3-map.yaml.
 id: dea:touchpoints-modernization-v1
 repo_id: maturity-model-modernization
-version: 0.1.1-draft
+version: 0.1.2-draft
 status: draft
 metamodel_version: 1.0.0
 contract:
@@ -24,14 +28,14 @@ touchpoints:
     Both models import the operations-modernization dimension package from
     maturity-components. Scoring and scale semantics remain owned by each
     model (component is kind: import). The peer scores deployment/change
-    automation (OPS-D5-SD3-C08) against the component; this model's
+    automation (OPS-D07-SD03-C03) against the component; this model's
     execution-operations practice area covers modernisation execution.
   overlap_resolution: >-
     Shared component content is SINGLE-SOURCED in maturity-components; each
     model owns only its scoring of it. Duplicated criteria are prohibited.
   criteria_mapping:
   - ours: execution-operations     # practice area (15-criterion catalog)
-    theirs: OPS-D5-SD3-C08
+    theirs: OPS-D07-SD03-C03    # was OPS-D5-SD3-C08
     note: >-
       Peer catalog ids are practice-area scoped and concern modernisation
       execution, not deployment automation; the shared component carries
